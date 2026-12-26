@@ -1,0 +1,15 @@
+# 本地产物与账本：报告可以重跑，账本每天一行，都不进仓库
+state/
+samples/*.json
+tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
